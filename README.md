@@ -197,4 +197,5 @@ Games
 
 [wbwwb-ko](https://github.com/simnalamburt/wbwwb-ko)
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for PixiJS workflow orchestration, automated 2D rendering pipeline management, and multi-agent coordination. MIT licensed.
 [LegendOfMountainSea](https://github.com/SkyHarp/LegendOfMountainSea) – 4X sandbox game with legend of Mountain and Sea Classics.
