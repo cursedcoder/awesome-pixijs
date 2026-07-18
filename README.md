@@ -124,6 +124,8 @@ Particles
 
 [pixi-particles-editor](https://github.com/pixijs/pixi-particles-editor) – see online [demo](http://pixijs.github.io/pixi-particles-editor/).
 
+[particlr](https://particlr.com) – browser-based visual editor for particle effects; exports a versioned JSON document played back by [@particlr/runtime](https://www.npmjs.com/package/@particlr/runtime) (MIT) on Pixi v8 and v7.
+
 
 Game Engines
 ============
