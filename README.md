@@ -149,6 +149,10 @@ Integrations
 
 [RobotlegsJS-Pixi](https://github.com/RobotlegsJS/RobotlegsJS-Pixi) – RobotlegsJS framework integration with PixiJS.
 
+[zImporter PIXI 8](https://github.com/zStudiosLTD/zImporter_PIXI8) – load zStudio-exported scenes into Pixi.js v8 in a few lines of code.
+
+[zImporter PIXI 7](https://github.com/zStudiosLTD/zImporter_PIXI7) – load zStudio-exported scenes into Pixi.js v7 in a few lines of code.
+
 Books & Learning
 ================
 
@@ -169,6 +173,8 @@ Forks
 
 Tools
 =====
+
+[zStudio](https://zstudiosltd.com/) – visual UI and layout editor for Pixi.js and Phaser, free to download. Export scenes to JSON, load in 5 lines of code via zimporter-pixi.
 
 [TexturePacker](https://www.codeandweb.com/texturepacker) – sprite sheet packer for PixiJS with graphical user interface and command line. Optimizes sprite sheets for best render quality and low memory usage.
 
