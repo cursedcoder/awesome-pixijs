@@ -120,6 +120,8 @@ Audio
 Particles
 =========
 
+[nixie-fx](https://github.com/azakhary/nixie-fx) – particle and VFX runtime with a browser-based editor, effects export as JSON and load at runtime.
+
 [pixi-particles](https://github.com/pixijs/pixi-particles) – official particles plugin.
 
 [pixi-particles-editor](https://github.com/pixijs/pixi-particles-editor) – see online [demo](http://pixijs.github.io/pixi-particles-editor/).
